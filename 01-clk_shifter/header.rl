@@ -9,9 +9,9 @@ module clk_shifter#(
 	F_CLK = 5000,
 	F_CLK_NEW = 1000
 )(
-	input clk,
-	input rst_n,
-	output reg clk_new = 0
+	in clk,
+	in rst_n,
+	out reg clk_new = 0
 ) {
 	reg [31:0] count = 0;
 
