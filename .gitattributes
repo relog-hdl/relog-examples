@@ -1,0 +1,3 @@
+# Force GitHub Linguist to ignore Relog
+*.rl -linguist-detectable
+*.rlh -linguist-detectable
