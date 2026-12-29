@@ -1,16 +1,18 @@
 `include "header.rl"
-`include "header.rl"
+
+`include "impl.rl"
+`include "impl.rl"
 // oops, accidentally included it twice
 // sure hope an include guard will save me from duplicate definition
 
 module top() {
-	wire clk, clk_new;
-	reg rst_n = 1;
+	wire clk_top, clk_new_top;
+	reg rst_n_top = 1;
 
 	clk_shifter#(10000,1000) cs1{
-		.clk(clk),
-		.rst_n(rst_n),
-		.clk_new(clk_new)
+		clk: clk_top,
+		rst_n: rst_n_top,
+		clk_new: clk_new_top
 	};
 }
 

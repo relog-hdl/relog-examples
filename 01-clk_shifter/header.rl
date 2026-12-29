@@ -12,14 +12,7 @@ module clk_shifter#(
 	in clk,
 	in rst_n,
 	out reg clk_new = 0
-) {
-	reg [31:0] count = 0;
-
-	@p clk, @n rst_n {
-		count <= rst_n ? count == F_CLK/F_CLK_NEW/2 ? 0 : count + 1 : 0;
-		clk_new <= rst_n ? count == F_CLK/F_CLK_NEW/2 ? ~clk_new : clk_new : 0;
-	}
-}
+);
 
 `endif
 
